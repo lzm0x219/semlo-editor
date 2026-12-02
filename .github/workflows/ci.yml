@@ -38,7 +38,7 @@ jobs:
     name: 完整浏览器回归 (${{ matrix.shard }}/${{ strategy.job-total }})
     runs-on: ubuntu-latest
     container: &playwright-container
-      image: mcr.microsoft.com/playwright:v1.65.0-resolute@sha256:916c9fb63a8340822589dd5c821dae82e8012106bb8515a72f278d97f277446a
+      image: mcr.microsoft.com/playwright:v1.65.2-resolute@sha256:c424a656aef80684464f8cf7d7b44317454ebe9899aeb231fc887767fcb28fab
       options: --ipc=host
     timeout-minutes: 60
     strategy:
